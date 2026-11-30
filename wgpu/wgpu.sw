@@ -335,7 +335,7 @@ impl RenderPass {
 
     /// Sets the depth attachment for depth testing using a [`TextureViewHandle`].
     fn set_depth_attachment(mut self, depth_view: TextureViewHandle) { // TODO: should be DepthViewHandle in the future
-        self.depth_attachment = depth_view::<Int>
+        self.depth_attachment = depth_view<Int>
         self.depth_should_clear = true
         self.depth_clear_value = 1.0
         self.depth_store = true
@@ -603,14 +603,14 @@ impl SamplerHandle {
 external 900 fn create_index_buffer_u16(buffer: Any, description: String) -> IndexBufferHandle
 
 /// Allocates an empty vertex buffer for `element_count` elements of `type_id`.
-/// Call using `alloc_vertex_buffer::<YourType>(element_count, "some string")`.
+/// Call using `alloc_vertex_buffer<YourType>(element_count, "some string")`.
 external 993 fn alloc_vertex_buffer(type_id: Int, element_count: Int, description: String) -> VertexBufferHandle
 external 901 fn create_vertex_buffer(buffer: Any, description: String) -> VertexBufferHandle
 
 external 994 fn create_storage_buffer(buffer: Any, description: String) -> StorageBufferHandle
 
 /// Allocates an empty storage buffer for `element_count` elements of `type_id`.
-/// Call using `alloc_storage_buffer::<YourType>(element_count, "some string")`.
+/// Call using `alloc_storage_buffer<YourType>(element_count, "some string")`.
 external 995 fn alloc_storage_buffer(type_id: Int, element_count: Int, description: String) -> StorageBufferHandle
 
 external 910 fn create_uniform_buffer(buffer: Any, description: String) -> UniformBufferHandle

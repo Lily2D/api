@@ -14,6 +14,6 @@ type Version = U32
 /// Get prepared config. It was filled in by `config.yini` in project root and/or lily command line arguments
 ///
 /// ```
-/// game_config := lily::config::get::<GameConfig>()
+/// game_config := lily::config::get<GameConfig>()
 /// ```
 external 13500 fn get(type_id: Int) -> Any

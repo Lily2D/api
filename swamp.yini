@@ -1,7 +1,8 @@
 name: lily
-version: "0.8.2"
+version: "0.8.3"
 description: built in API for Lily2D
 edition: 2026
+compiler_version: "0.12.20"
 
 [package]
 crates: [app, audio, bmf, config, fentags, gm, input, layout_tags, net, persistence, pixels, screen, user, wgpu, wgpu_types]
